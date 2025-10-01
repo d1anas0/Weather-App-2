@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Weather-App-2/static/css/main.4c2e0cb1.chunk.css",
+    "main.js": "/Weather-App-2/static/js/main.e60b9537.chunk.js",
+    "main.js.map": "/Weather-App-2/static/js/main.e60b9537.chunk.js.map",
+    "runtime-main.js": "/Weather-App-2/static/js/runtime-main.485c6cf0.js",
+    "runtime-main.js.map": "/Weather-App-2/static/js/runtime-main.485c6cf0.js.map",
+    "static/js/2.552ad779.chunk.js": "/Weather-App-2/static/js/2.552ad779.chunk.js",
+    "static/js/2.552ad779.chunk.js.map": "/Weather-App-2/static/js/2.552ad779.chunk.js.map",
+    "index.html": "/Weather-App-2/index.html",
+    "static/css/main.4c2e0cb1.chunk.css.map": "/Weather-App-2/static/css/main.4c2e0cb1.chunk.css.map",
+    "static/js/2.552ad779.chunk.js.LICENSE.txt": "/Weather-App-2/static/js/2.552ad779.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.485c6cf0.js",
+    "static/js/2.552ad779.chunk.js",
+    "static/css/main.4c2e0cb1.chunk.css",
+    "static/js/main.e60b9537.chunk.js"
+  ]
+}
