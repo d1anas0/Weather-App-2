@@ -6,6 +6,8 @@
 
 This is a simple weather application built with React. The app allows users to enter a city name and fetches the current weather data from the Open-Meteo API. The weather information is displayed in a user-friendly format.
 
+Check it out here: https://d1anas0.github.io/Weather-App-2/
+
 ## Project Structure
 
 ```
