@@ -1,6 +1,6 @@
-# Weather App (Global - CAT1 - AI Training for Software Engineering Graduates - 2025)
+# Weather App
 
-### Giving vibe coding a go :P
+### Exploring the utility of various AI tools such as Tabnine, Qodo Gen, comparing this against CoPilot.
 
 ## Description
 
