@@ -3,11 +3,14 @@
   "version": "1.0.0",
   "description": "A simple weather app that fetches weather data based on user input.",
   "main": "src/index.js",
+  "homepage": "https://d1anas0.github.io/Weather-App-2",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "jest",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "keywords": [
     "weather",
@@ -17,6 +20,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-scripts": "4.0.3"
@@ -28,7 +32,6 @@
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.3.0"
   },
-  "homepage": "http://yourusername.github.io/weather-app",
   "browserslist": {
     "production": [
       ">0.2%",
