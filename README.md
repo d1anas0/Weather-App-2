@@ -44,6 +44,7 @@ weather-app
    ```
    npm install
    ```
+   This will install all required packages, including the `prop-types` library used for runtime type checking.
 
 3. Start the application:
 
@@ -52,6 +53,16 @@ weather-app
    ```
 
 4. Open your browser and navigate to `http://localhost:3000` to view the app.
+
+## Linting
+
+To check the code style using ESLint, run:
+
+```
+npm run lint
+```
+
+This will lint the source files in the `src` directory according to the project's ESLint configuration.
 
 ## Running Tests Locally
 
